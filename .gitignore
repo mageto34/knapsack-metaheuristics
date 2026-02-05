@@ -1,0 +1,10 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Build outputs
+out/
+classes/
+
+# OS files
+.DS_Store
